@@ -18,7 +18,11 @@ This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersi
 
 To target the property `AppVersion` and update it's value, you would set `Bugsnag.AppVersion` as your Property Path.
 
-## Setting a Source Control Provider
+## Notification configuration
+
+[Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
+
+## Include source control information
 
 ### Supported Source Control Providers
 
