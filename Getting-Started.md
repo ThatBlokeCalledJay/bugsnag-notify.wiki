@@ -46,3 +46,8 @@ In the above example, you would target `MyProperty` the same as you would in jav
 ```
 
 In the above example, let's say you wanted to target the second instance of `Key` and update it's value. Again, as with javascript, you would specify the property path and an array index like so `MyNestedObject.NestedProperty[1].Key`
+
+## Setting a Source Control Provider
+
+### The Unofficial "Azure DevOps Git" Provider
+Currently, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will, if it means that much to you guys, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.
