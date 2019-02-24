@@ -51,28 +51,30 @@ In the above example, let's say you wanted to target the second instance of `Key
 
 #### Supported Source Control Providers
 
-If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some additional, rich features and information. You may notice on your release dashboard, a couple of links pointing to your repo.
+If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful [features and information](https://docs.bugsnag.com/product/releases/releases-dashboard/). To start you may notice, on your release dashboard, a couple of links pointing to your repo.
 
 ![Bgsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
   
-Unfortunately, Azure DevOps Git repos aren't supported by Bugsnag.  
+This is very cool, but unfortunately, Azure DevOps Git repos aren't supported by Bugsnag.  
   
 But wait...
 
 ### The Unofficial "Azure DevOps Git" Provider
-As previously stated, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means that much to you guys, as it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.  
+As previously stated, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means as much to you guys, as it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution in the form of the `Azure DevOps Git (unofficial)` provider.  
 
-You can see from my Dashboard, Bugsnag is still asking me to provide source control information.
+Using this provider, you can see from my Dashboard, Bugsnag is still asking me to provide source control information. 'Add links to source control'
 
 ![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-azgit.png)
 
-I may not be able to get the full feature-set using my DevOps repo, but I can still associate a commit with a release in Bugsnag.  
+but if you drill into the release, you will see, on the Metadata card, a link to my repo and the commit this release is associated with.
 
-Choose `Azure DevOps Git (unofficial)` from the Source Control Provider list, and fill in the required fields. For my Revision value, I have chosen to use a [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?view=azure-devops&tabs=yaml)
+![DevOps Git Commit Meta](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-meta.png)
+
+We may not be able to get the full feature-set using a DevOps repo, but we can still link a bug, to a release, to a commit, and this is what counts when tracking down the origin of a bug.  
+
+To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control Provider list, and fill in the required fields as you would for a supported provider. For my Revision value, I have chosen to use the [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?view=azure-devops&tabs=yaml) `Build.SourceVersion` which is basically the commit id that triggered the pipeline.
 
 ![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields.png)
 
-The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is how the information is used and what Bugsnag does with it. Bugsnag will still prompt us with 'Add links to source control', but if you drill into the release, you will see, on the Metadata card, a link to our repo, and the commit this release is associated with.
-
-![DevOps Git Commit Meta](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-meta.png)
+The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is, as you've seen above, how the information is used and what Bugsnag does with it. Bugsnag Notify as taking the repository information, generating a url which points back to our commit, and passes it to Bugsnag as metadata.
 
