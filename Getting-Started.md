@@ -49,7 +49,7 @@ In the above example, let's say you wanted to target the second instance of `Key
 
 ## Setting a Source Control Provider
 
-#### Supported Source Control Providers
+### Supported Source Control Providers
 
 If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features and information](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting this up Bugsnag Notify up couldn't be easier.
 
