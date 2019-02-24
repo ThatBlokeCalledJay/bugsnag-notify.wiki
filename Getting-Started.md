@@ -5,7 +5,7 @@
 You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`. If you select `Json File`, you will need to provide a path to a file (this can be done by clicking on the [...] button), and a Json Property Path.
 
 ### Json Property Path
-This tells Bugsnag Auto Version where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
+This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
 
 ```json
 }
