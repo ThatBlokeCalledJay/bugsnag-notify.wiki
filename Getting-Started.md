@@ -2,7 +2,10 @@
 
 ## App Version Source
 
+You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`
+
 ### Value
+This is where you tell Bugsnag Notify, the app version you want to send to Bugsnag
 
 ### Json File
 
