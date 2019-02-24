@@ -49,5 +49,30 @@ In the above example, let's say you wanted to target the second instance of `Key
 
 ## Setting a Source Control Provider
 
+#### Supported Source Control Providers
+
+If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some additional, rich features and information. You may notice on your release dashboard, a couple of links pointing to your repo.
+
+![Bgsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
+  
+Unfortunately, Azure DevOps Git repos aren't supported by Bugsnag.  
+  
+But wait...
+
 ### The Unofficial "Azure DevOps Git" Provider
-Currently, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means that much to you guys, and it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.
+As previously stated, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means that much to you guys, as it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.  
+
+You can see from my Dashboard, Bugsnag is still asking me to provide source control information.
+
+![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-azgit.png)
+
+I may not be able to get the full feature-set using my DevOps repo, but I can still associate a commit with a release in Bugsnag.  
+
+Choose `Azure DevOps Git (unofficial)` from the Source Control Provider list, and fill in the required fields. For my Revision value, I have chosen to use a [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?view=azure-devops&tabs=yaml)
+
+![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields.png)
+
+The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is how the information is used and what Bugsnag does with it. Bugsnag will still prompt us with 'Add links to source control', but if you drill into the release, you will see, on the Metadata card, a link to our repo, and the commit this release is associated with.
+
+![DevOps Git Commit Meta](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-meta.png)
+
