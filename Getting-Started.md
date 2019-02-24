@@ -2,36 +2,31 @@
 
 ## App Version Source
 
-You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`
-
-### Value
-This is where you tell Bugsnag Notify, the app version you want to send to Bugsnag
-
-### Json File
+You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`. If you select `Json File`, you will need to provide a file and a Json Property Path.
 
 ### Json Property Path
-Set the path to your property as you would in javascript when targeting an object's properties.  
+This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example.  
 
 ```json
 {
-    "MyProperty":"TheValueToUpdate"
+    "AppVersion":"TheValueToUpdate"
 }
 ```
 
-To target the above property `MyProperty` and update it's value, you would set `MyProperty` as your Property Path.
+To target the above property `AppVersion` and update it's value, you would set `AppVersion` as your Property Path.
   
 #### Nested objects
 
 ```json
 {
     "Property1": "Value1",
-    "MyNestedObject": {
-        "MyProperty": "TheValueToUpdate"
+    "Bugsnag": {
+        "AppVersion": "TheValueToUpdate"
     }
 }
 ```
 
-In the above example, you would target `MyProperty` the same as you would in javascript `MyNestedObject.MyProperty` You don't have to stop there, you can access properties on objects nested much deeper than that.
+In the above example, you would target `AppVersion` like so `Bugsnag.AppVersion`.
   
 #### Nested objects and arrays
 
