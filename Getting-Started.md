@@ -1,7 +1,13 @@
 # This page is still actively being updated
 
-## Json Property Path
-Simply specify the property path as you would in javascript.  
+## App Version Source
+
+### Value
+
+### Json File
+
+### Json Property Path
+Set the path to your property as you would in javascript when targeting an object's properties.  
 
 ```json
 {
@@ -11,7 +17,7 @@ Simply specify the property path as you would in javascript.
 
 To target the above property `MyProperty` and update it's value, you would set `MyProperty` as your Property Path.
   
-### Nested objects
+#### Nested objects
 
 ```json
 {
@@ -24,7 +30,7 @@ To target the above property `MyProperty` and update it's value, you would set `
 
 In the above example, you would target `MyProperty` the same as you would in javascript `MyNestedObject.MyProperty` You don't have to stop there, you can access properties on objects nested much deeper than that.
   
-### Nested objects and arrays
+#### Nested objects and arrays
 
 ```json
 {
