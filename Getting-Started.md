@@ -1,10 +1,20 @@
-# This page is still actively being updated
+## This page is still actively being updated
 
-## App Version Source
+# Notify Bugsnag of a release
+
+## Quick setup guide
+
+1.
+2.
+3.
+
+## In more detail
+
+### App Version Source
 
 You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`. If you select `Json File`, you will need to provide a path to a file (this can be done by clicking on the [...] button), and a Json Property Path.
 
-### Json Property Path
+#### Json Property Path
 This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
 
 ```json
@@ -18,13 +28,13 @@ This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersi
 
 To target the property `AppVersion` and update it's value, you would set `Bugsnag.AppVersion` as your Property Path.
 
-## Notification configuration
+### Notification configuration
 
 ![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
 
-## Include source control information
+### Include source control information
 
-### Supported Source Control Providers
+#### Supported Source Control Providers
 
 If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features and information](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting this up Bugsnag Notify up couldn't be easier.
 
@@ -40,7 +50,7 @@ This is very cool, but unfortunately, Azure DevOps Git repos aren't supported by
   
 But wait...
 
-### The Unofficial "Azure DevOps Git" Provider
+#### The Unofficial "Azure DevOps Git" Provider
 As previously stated, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means as much to you guys, as it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution in the form of the `Azure DevOps Git (unofficial)` provider.  
 
 Using this provider, you can see from my Dashboard, Bugsnag is still asking me to provide source control information. 'Add links to source control'
