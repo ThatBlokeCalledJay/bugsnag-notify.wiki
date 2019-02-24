@@ -51,10 +51,16 @@ In the above example, let's say you wanted to target the second instance of `Key
 
 #### Supported Source Control Providers
 
-If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful [features and information](https://docs.bugsnag.com/product/releases/releases-dashboard/). To start you may notice, on your release dashboard, a couple of links pointing to your repo.
+If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features and information](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting this up Bugsnag Notify up couldn't be easier.
+
+![Repo Info Git](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields-git.png)
+
+The first thing you may notice after setting this up is, you get some funky new links on your release cards, pointing back to your repo and the associated commit. 
 
 ![Bgsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
   
+>For more help on this subject, you can checkout [Bugsnag's docs](https://bugsnagbuildapi.docs.apiary.io/#/introduction/source-control).
+
 This is very cool, but unfortunately, Azure DevOps Git repos aren't supported by Bugsnag.  
   
 But wait...
@@ -72,7 +78,7 @@ but if you drill into the release, you will see, on the Metadata card, a link to
 
 We may not be able to get the full feature-set using a DevOps repo, but we can still link a bug, to a release, to a commit, and this is what counts when tracking down the origin of a bug.  
 
-To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control Provider list, and fill in the required fields as you would for a supported provider. For my Revision value, I have chosen to use the [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?view=azure-devops&tabs=yaml) `Build.SourceVersion` which is basically the commit id that triggered the pipeline.
+To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control Provider list, and fill in the required fields as you would for a supported provider, obviously using your DevOps repo url. For my Revision value, I have chosen to use the [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables?view=azure-devops&tabs=yaml) `Build.SourceVersion` which is basically the commit id that triggered the pipeline.
 
 ![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields.png)
 
