@@ -5,51 +5,18 @@
 You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`. If you select `Json File`, you will need to provide a path to a file (this can be done by clicking on the [...] button), and a Json Property Path.
 
 ### Json Property Path
-This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example.  
+This tells Bugsnag Auto Version where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
 
 ```json
-{
-    "AppVersion":"TheValueToUpdate"
+}
+  "Bugsnag": {
+    "ApiKey": "my-super-official-bugsnag-api-key",
+    "AppVersion": "1.0.0",
+    "AutoCaptureSessions": true
 }
 ```
 
-To target the above property `AppVersion` and update it's value, you would set `AppVersion` as your Property Path.
-  
-#### Nested objects
-
-```json
-{
-    "Property1": "Value1",
-    "Bugsnag": {
-        "AppVersion": "TheValueToUpdate"
-    }
-}
-```
-
-In the above example, you would target `AppVersion` like so `Bugsnag.AppVersion`.
-  
-#### Nested objects and arrays
-
-```json
-{
-    "Property1": "Value1",
-    "MyNestedObject": {
-        "NestedProperty": [
-            {
-                "Key": "Value1"
-            },
-            {
-                "Key": "Value2"
-            },
-            {
-                "Key": "Value3"
-            }
-        ]
-    }
-}
-```
-
-In the above example, let's say you wanted to target the second instance of `Key` and update it's value. Again, as with javascript, you would specify the property path and an array index like so `MyNestedObject.NestedProperty[1].Key`
+To target the property `AppVersion` and update it's value, you would set `Bugsnag.AppVersion` as your Property Path.
 
 ## Setting a Source Control Provider
 
