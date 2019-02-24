@@ -20,7 +20,7 @@ To target the property `AppVersion` and update it's value, you would set `Bugsna
 
 ## Notification configuration
 
-[Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
+![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
 
 ## Include source control information
 
@@ -32,7 +32,7 @@ If you use a supported source control provider e.g. GitHub, Bugsnag can provide 
 
 The first thing you may notice after setting this up is, you get some funky new links on your release cards, pointing back to your repo and the associated commit. 
 
-![Bgsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
+![Bugsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
   
 >For more help on this subject, you can checkout [Bugsnag's docs](https://bugsnagbuildapi.docs.apiary.io/#/introduction/source-control).
 
