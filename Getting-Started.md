@@ -50,4 +50,4 @@ In the above example, let's say you wanted to target the second instance of `Key
 ## Setting a Source Control Provider
 
 ### The Unofficial "Azure DevOps Git" Provider
-Currently, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will, if it means that much to you guys, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.
+Currently, Bugsnag doesn't support Azure DevOps Git as a source control provider, that's not to say they never will. If it means that much to you guys, and it does to me, you should probably let them know. In the meantime, Bugsnag Notify can offer a half-way solution.
