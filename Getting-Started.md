@@ -83,7 +83,7 @@ To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control P
 The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is, as you've seen above, how the information is used and what Bugsnag does with it. Bugsnag Notify as taking the repository information, generating a url which points back to our commit, and passes it to Bugsnag as metadata.
 
 
-### Example Notification configuration
+## Example minimum configuration
 
 ![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
 
