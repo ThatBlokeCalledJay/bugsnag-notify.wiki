@@ -39,29 +39,7 @@ This could be the name of the person who initiated the build or release. Azure D
 **Release Stage**  
 For example, Development, Production, Test etc.
 
-## In more detail
-
-### App Version Source
-
-You can choose between `Value` and `Json File`. If you choose `Value`, you can simply enter the version into the App Version field, or reference an environment variable `$(MyVersionVariable)`. If you select `Json File`, you will need to provide a path to a file (this can be done by clicking on the [...] button), and a Json Property Path.
-
-#### Json Property Path
-This tells Bugsnag Notify where in your json object to locate Bugsnag's AppVersion property. You set the path to your property as you would in javascript when targeting an object's properties. For example, if your Bugsnag settings section looks like this  
-
-```json
-}
-  "Bugsnag": {
-    "ApiKey": "my-super-official-bugsnag-api-key",
-    "AppVersion": "1.0.0",
-    "AutoCaptureSessions": true
-}
-```
-
-To target the property `AppVersion` and update it's value, you would set `Bugsnag.AppVersion` as your Property Path.
-
-### Notification configuration
-
-![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
+## Padding out the experience
 
 ### Include source control information
 
@@ -99,4 +77,10 @@ To set this up, choose `Azure DevOps Git (unofficial)` from the Source Control P
 ![Source Control Provider](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields.png)
 
 The setup is pretty much the same as it would be for GitHub or BitBucket, the difference is, as you've seen above, how the information is used and what Bugsnag does with it. Bugsnag Notify as taking the repository information, generating a url which points back to our commit, and passes it to Bugsnag as metadata.
+
+
+### Example Notification configuration
+
+![Notify Fields](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/notify-fields.png)
+
 
