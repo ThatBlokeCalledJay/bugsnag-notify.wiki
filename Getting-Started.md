@@ -45,7 +45,7 @@ For example, Development, Production, Test etc.
 
 #### Supported Source Control Providers
 
-If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting up Bugsnag Notify couldn't be easier. All you need is the url to your repo, and a build version\revision number, and that's it.
+If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting up Bugsnag Notify couldn't be easier. All you need is the url to your repo, and a commit's version\revision hash\number\id, and that's it.
 
 ![Repo Info Git](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields-git.png)
 
