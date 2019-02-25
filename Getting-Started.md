@@ -4,9 +4,40 @@
 
 ## Quick setup guide
 
-1.
-2.
-3.
+All if these fields are defined by bugsnags build api. For more depth information about what and why, checkout Bugsnag's [docs](https://bugsnagbuildapi.docs.apiary.io/)
+
+**Providing an AppVersion by Value**  
+Simply enter your app version into the "App Version" field, or reference an environment variable e.g. `$(MyAppVersion)`.
+
+![App Version Value](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/av-source-value.png)
+
+**Providing an AppVersion by Json File**  
+Select the json file that contains your Bugsnag AppVersion. This may be one of your project's  appsettings.json files. Then provide a path to the AppVersion inside your json file.
+
+```
+}
+  "Bugsnag": {
+    "ApiKey": "my-super-official-bugsnag-api-key",
+    "AppVersion": "1.0.0",
+    "AutoCaptureSessions": true
+}
+```
+
+The path to AppVersion in the example above would be `Bugsnag.AppVersion`
+
+![App Version Json File](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/av-source-file.png)
+
+**Set the Bugsnag notify URL**  
+The default url is `https://build.bugsnag.com/` but you may require a different URL if you are on-prem.
+
+**Bugsnag Api key**  
+Provide your Bugsnag Api key.
+
+**Builder Name**  
+This could be the name of the person who initiated the build or release. Azure DevOps provides a [predefined environment variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables) for this `$(Build.RequestFor)`  
+
+**Release Stage**  
+For example, Development, Production, Test etc.
 
 ## In more detail
 
