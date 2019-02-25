@@ -2,7 +2,7 @@
 
 ## Quick setup guide
 
-All if these fields are defined by bugsnags build api. For more depth information about what and why, checkout Bugsnag's [docs](https://bugsnagbuildapi.docs.apiary.io/)
+All of the following fields are defined by Bugsnag's build api. For more information what, where and why, checkout Bugsnag's [docs](https://bugsnagbuildapi.docs.apiary.io/)
 
 **Providing an AppVersion by Value**  
 Simply enter your app version into the "App Version" field, or reference an environment variable e.g. `$(MyAppVersion)`.
