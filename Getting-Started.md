@@ -34,7 +34,7 @@ Provide your Bugsnag Api key.
 **Builder Name**  
 This could be the name of the person who initiated the build or release. 
 
-> **Tip:** Azure DevOps provides a [predefined environment variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables) for this `$(Build.RequestFor)`  
+> **Tip:** Azure DevOps provides a [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables) for this `$(Build.RequestFor)`  
 
 **Release Stage**  
 For example, Development, Production, Test etc.
@@ -47,7 +47,7 @@ For example, Development, Production, Test etc.
 
 If you use a supported source control provider e.g. GitHub, Bugsnag can provide you with some really useful, additional [features](https://docs.bugsnag.com/product/releases/releases-dashboard/). Setting up Bugsnag Notify couldn't be easier. All you need is the url to your repo, and a commit's version\revision hash\number\id, and that's it.
 
-> **Tip:** Azure DevOps provides you with a great [predefined environment variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables) for accessing the initiating commit's hash `$(Build.SourceVersion)`
+> **Tip:** Azure DevOps provides you with a great [predefined build variable](https://docs.microsoft.com/en-us/azure/devops/pipelines/build/variables) for accessing the initiating commit's hash `$(Build.SourceVersion)`
 
 ![Repo Info Git](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields-git.png)
 
