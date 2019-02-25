@@ -53,7 +53,7 @@ If you use a supported source control provider e.g. GitHub, Bugsnag can provide 
 
 ![Repo Info Git](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/repo-fields-git.png)
 
-The first thing you may notice after setting this up is, you get some funky new links on your release cards, pointing back to your repo and the associated commit. 
+The first thing you may notice after setting this up is, you get some funky new links on your release cards, pointing back to your repo and the associated commit. You can also see who created the release.
 
 ![Bugsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
   
