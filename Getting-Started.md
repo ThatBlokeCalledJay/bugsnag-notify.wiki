@@ -1,5 +1,3 @@
-## This page is still actively being updated
-
 # Notify Bugsnag of a release
 
 ## Quick setup guide
