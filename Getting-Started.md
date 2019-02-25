@@ -53,7 +53,7 @@ The first thing you may notice after setting this up is, you get some funky new 
 
 ![Bugsnag Release GitHub](https://thatblokecalledjay.blob.core.windows.net/public-images/bn/bugsnag-release-git.png)
   
->For more help on this subject, you can checkout [Bugsnag's docs](https://bugsnagbuildapi.docs.apiary.io/#/introduction/source-control).
+> Bugsnag offers lots of cool features based on your release information. For more help on this subject, you should checkout Bugsnag's [docs](https://bugsnagbuildapi.docs.apiary.io/#/introduction/source-control).
 
 This is very cool, but unfortunately, Azure DevOps Git repos aren't supported by Bugsnag.  
   
